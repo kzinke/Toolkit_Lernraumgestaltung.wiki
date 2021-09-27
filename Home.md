@@ -33,5 +33,3 @@ Insbesondere schlagen wir vor:
 
 ### 1.2 Ein prinzipiengeleiteter Ansatz
 
-![Frosch](frog.jpg)
-![](frog.jpg)
